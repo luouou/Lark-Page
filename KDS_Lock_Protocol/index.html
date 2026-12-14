@@ -5046,7 +5046,7 @@ end
 <tr>
 <td>数据</td>
 <td>2</td>
-<td>Data[0]：产测功能点 <br /> 0x00：扫描指定路由器 <br /> 0x01：连接指定路由器 <br /> 0x02：猫眼硬件测试 <br /> 0x03：猫眼音频对讲</td>
+<td>Data[0]：产测功能点 <br /> 0x00：扫描指定路由器 <br /> 0x01：连接指定路由器 <br /> 0x02：猫眼硬件测试 <br /> 0x03：猫眼音频对讲<br /> 0x04：镜头连接<br /> 0x05：蓝牙广播</td>
 </tr>
 <tr>
 <td>校验和</td>
@@ -5118,13 +5118,15 @@ end
 <li>
 <p>猫眼硬件测试</p>
 </li>
-<li>Data[0] = 0x00 时表示测试成功，Data[1] = 0x00 表示猫眼板按键正常</li>
+<li>USB 镜头连接测试</li>
+<li>Data[0] = 0x00 时表示测试成功</li>
 <li>
-<p>Data[0] = 0x01 时表示测试失败，Data[1] = 0x01 猫眼板按键异常</p>
+<p>Data[0] = 0x01 时表示测试失败</p>
 </li>
 <li>
 <p>猫眼音频对讲</p>
 </li>
+<li>蓝牙广播</li>
 <li>直接返回0x03，要人工判断好坏</li>
 </ul>
 <p><strong>示例</strong>：</p>
@@ -7441,6 +7443,8 @@ end
 # 电量 52%
 55 AA 00 05 00 2A 00 06 06 26 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 34 00 00 00 00 94
 
+# 标准模式
+55 AA 00 05 00 05 00 06 0E 01 00 1E
 </code></pre>
 <h2 id="kiot_2">KIOT 事件定义<a class="headerlink" href="#kiot_2" title="Permanent link">&para;</a></h2>
 <h3 id="id_2">事件ID<a class="headerlink" href="#id_2" title="Permanent link">&para;</a></h3>
